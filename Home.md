@@ -18,5 +18,5 @@ Les types MIME offerts sont :
 ## Configurer Firefox
 
 
-
+![](https://raw.githubusercontent.com/Qliic/avrdude_py/master/avrdude_py_firefox.png)
 
