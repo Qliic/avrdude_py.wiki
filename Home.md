@@ -9,15 +9,7 @@ Les types MIME offerts sont :
 * application/uno
 * application/nano
 
-## TO DO
-
-* automatiser la configuration de Firefox
-* développer une interface pour le programme Python
-* automatiser la recherche du port USB associé au contrôleur
-* paramétrer les scripts en fonction du répertoire d'installation
-
 ## Configurer Firefox
-
 
 ![](https://raw.githubusercontent.com/Qliic/avrdude_py/master/avrdude_py_firefox.png)
 
@@ -27,3 +19,18 @@ Une fois effectuée l'installation locale de avrdude_py et la configuration de F
 
 * http://vps62579.vps.ovh.ca:8080/uno
 * http://vps62579.vps.ovh.ca:8080/nano 
+
+## Confirmation
+
+Lorsque le programme a été chargé dans le contrôleur, une fenêtre de dialogue apparaît.
+
+![](https://raw.githubusercontent.com/Qliic/avrdude_py/master/avrdude_py_firefox_success.png)
+
+
+## TO DO
+
+* automatiser la configuration de Firefox
+* développer une interface pour le programme Python
+* automatiser la recherche du port USB associé au contrôleur
+* paramétrer les scripts en fonction du répertoire d'installation
+
